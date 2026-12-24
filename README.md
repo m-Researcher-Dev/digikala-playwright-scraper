@@ -39,9 +39,9 @@
 ## 🚀 نصب
 
 ```bash
-git clone https://github.com/<your-username>/digikala-playwright-scraper.git
+git clone https://github.com/m-Researcher-Dev/digikala-playwright-scraper.git
 cd digikala-playwright-scraper
-pip install -r requirements.txt
+pip install streamlit pandas openpyxl playwright
 playwright install chromium
 ```
 
@@ -114,9 +114,9 @@ The project follows a separation-of-concerns design: browser orchestration lives
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/<your-username>/digikala-playwright-scraper.git
+git clone https://github.com/m-Researcher-Dev/digikala-playwright-scraper.git
 cd digikala-playwright-scraper
-pip install -r requirements.txt
+pip install streamlit pandas openpyxl playwright
 playwright install chromium
 ```
 
