@@ -66,7 +66,7 @@ streamlit run app.py
 | `playwright_setting.py` | راه‌اندازی مرورگر، anti-detection، اسکرول و توابع استخراج |
 | `app.py` | رابط کاربری Streamlit و تابع `scrape_pages` |
 | `packages.txt` | وابستگی‌های سیستمی Chromium برای استقرار ابری |
-| `requirements.txt` | وابستگی‌های پایتون |
+| Dependencies | نصب مستقیم با `pip` طبق دستورهای بالا |
 
 ## ⚙️ تنظیمات
 
@@ -141,7 +141,7 @@ Then open `http://localhost:8501` in your browser.
 | `playwright_setting.py` | Browser setup, anti-detection, scrolling, and extraction helpers |
 | `app.py` | Streamlit UI and the `scrape_pages` orchestration function |
 | `packages.txt` | System-level Chromium dependencies for cloud deployment |
-| `requirements.txt` | Python dependencies |
+| Dependencies | Installed directly with `pip` as shown above |
 
 ## ⚙️ Configuration
 
