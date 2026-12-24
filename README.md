@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/digikala-playwright-banner.svg" alt="digikala-playwright-scraper project banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 💻 Digikala Laptop Scraper
 
 **A Playwright-based web scraper for Digikala laptop listings, delivered through a Streamlit interface.**
